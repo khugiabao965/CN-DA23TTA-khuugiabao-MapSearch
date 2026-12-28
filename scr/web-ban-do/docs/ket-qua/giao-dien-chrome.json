@@ -1,0 +1,290 @@
+{
+  "time": "2026-12-28T14:22:26.860Z",
+  "browser": "chrome",
+  "version": "159.0.8154.113",
+  "node": "v24.22.0",
+  "os": "Windows 11 Home Single Language 10.0.26300",
+  "passed": 31,
+  "total": 31,
+  "results": [
+    {
+      "id": "TC01",
+      "result": "Đạt",
+      "note": "",
+      "ms": 2838
+    },
+    {
+      "id": "TC02",
+      "result": "Đạt",
+      "note": "4 kết quả",
+      "ms": 1413
+    },
+    {
+      "id": "TC03",
+      "result": "Đạt",
+      "note": "",
+      "ms": 2584
+    },
+    {
+      "id": "TC04",
+      "result": "Đạt",
+      "note": "10 kết quả",
+      "ms": 2904
+    },
+    {
+      "id": "TC05",
+      "result": "Đạt",
+      "note": "",
+      "ms": 921
+    },
+    {
+      "id": "TC06",
+      "result": "Đạt",
+      "note": "2 yêu cầu, cách nhau 1107 ms",
+      "ms": 4920
+    },
+    {
+      "id": "TC07",
+      "result": "Đạt",
+      "note": "",
+      "ms": 2104
+    },
+    {
+      "id": "TC08",
+      "result": "Đạt",
+      "note": "",
+      "ms": 76
+    },
+    {
+      "id": "TC09",
+      "result": "Đạt",
+      "note": "",
+      "ms": 251
+    },
+    {
+      "id": "TC10",
+      "result": "Đạt",
+      "note": "",
+      "ms": 130
+    },
+    {
+      "id": "TC11",
+      "result": "Đạt",
+      "note": "",
+      "ms": 240
+    },
+    {
+      "id": "TC12",
+      "result": "Đạt",
+      "note": "7 ký tự: trình duyệt báo “Please lengthen this text to 8 characters or more (you are currently using 7 characters).”; trùng tên: “Tên đăng nhập đã được sử dụng.”",
+      "ms": 987
+    },
+    {
+      "id": "TC13",
+      "result": "Đạt",
+      "note": "",
+      "ms": 293
+    },
+    {
+      "id": "TC14",
+      "result": "Đạt",
+      "note": "phiên trình duyệt thứ hai, tách biệt cookie và localStorage",
+      "ms": 1142
+    },
+    {
+      "id": "TC15",
+      "result": "Đạt",
+      "note": "",
+      "ms": 1236
+    },
+    {
+      "id": "TC16",
+      "result": "Đạt",
+      "note": "",
+      "ms": 110
+    },
+    {
+      "id": "TC17",
+      "result": "Đạt",
+      "note": "",
+      "ms": 619
+    },
+    {
+      "id": "TC18",
+      "result": "Đạt",
+      "note": "",
+      "ms": 194
+    },
+    {
+      "id": "TC19",
+      "result": "Đạt",
+      "note": "",
+      "ms": 1460
+    },
+    {
+      "id": "TC20",
+      "result": "Đạt",
+      "note": "",
+      "ms": 286
+    },
+    {
+      "id": "TC21",
+      "result": "Đạt",
+      "note": "",
+      "ms": 548
+    },
+    {
+      "id": "TC22",
+      "result": "Đạt",
+      "note": "",
+      "ms": 155
+    },
+    {
+      "id": "TC23",
+      "result": "Đạt",
+      "note": "",
+      "ms": 682
+    },
+    {
+      "id": "TC24",
+      "result": "Đạt",
+      "note": "giả lập khung 390 × 844 và cảm ứng",
+      "ms": 2060
+    },
+    {
+      "id": "TC25",
+      "result": "Đạt",
+      "note": "",
+      "ms": 2205
+    },
+    {
+      "id": "TC26",
+      "result": "Đạt",
+      "note": "",
+      "ms": 350
+    },
+    {
+      "id": "TC27",
+      "result": "Đạt",
+      "note": "phản hồi Nominatim được thay bằng dữ liệu cố định",
+      "ms": 5249
+    },
+    {
+      "id": "TC28",
+      "result": "Đạt",
+      "note": "Ô tô · 4,9 km · khoảng 6 phút",
+      "ms": 4290
+    },
+    {
+      "id": "TC29",
+      "result": "Đạt",
+      "note": "",
+      "ms": 35
+    },
+    {
+      "id": "TC30",
+      "result": "Đạt",
+      "note": "",
+      "ms": 5513
+    },
+    {
+      "id": "TC31",
+      "result": "Đạt",
+      "note": "",
+      "ms": 8363
+    }
+  ],
+  "perf": {
+    "dcl": [
+      350,
+      353,
+      329,
+      645,
+      699
+    ],
+    "load": [
+      641,
+      631,
+      682,
+      969,
+      989
+    ],
+    "requests": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "tiles": [
+      28,
+      28,
+      28,
+      28,
+      28
+    ],
+    "appBytes": [
+      56619,
+      56619,
+      56619,
+      56619,
+      56619
+    ],
+    "search": [
+      {
+        "q": "bệnh viện Vĩnh Long",
+        "ms": 1364,
+        "results": 7
+      },
+      {
+        "q": "chợ Vĩnh Long",
+        "ms": 823,
+        "results": 2
+      },
+      {
+        "q": "Đại học Trà Vinh",
+        "ms": 845,
+        "results": 1
+      },
+      {
+        "q": "Văn Thánh Miếu",
+        "ms": 850,
+        "results": 1
+      },
+      {
+        "q": "bưu điện Vĩnh Long",
+        "ms": 925,
+        "results": 8
+      }
+    ],
+    "reverse": [
+      831,
+      1338,
+      1351
+    ],
+    "login": [
+      176.7,
+      177.4,
+      145.2,
+      145.4,
+      142.7,
+      143.6,
+      145.8,
+      143.9,
+      143,
+      146.6
+    ],
+    "favorites": [
+      3.3,
+      3.2,
+      2.8,
+      2.8,
+      2.9,
+      2.8,
+      3.7,
+      4.2,
+      3.8,
+      2.9
+    ]
+  }
+}

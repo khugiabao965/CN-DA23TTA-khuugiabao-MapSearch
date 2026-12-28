@@ -1,0 +1,4 @@
+Đo ngày 28/12/2026, Node.js v24.22.0, AMD Ryzen 5 7535HS, RAM 8 GB, Windows 11 Home.
+Đơn vị ms: trung vị (nhỏ nhất – lớn nhất) của 30 lần, gọi từ Node.js, không mở trình duyệt.
+API đăng nhập:            65.6 (64.3 – 67.9)
+Riêng băm và so mật khẩu: 61.2 (60.2 – 65.2)

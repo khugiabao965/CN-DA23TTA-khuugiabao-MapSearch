@@ -1,0 +1,17 @@
+Kiểm "đỏ rồi xanh" ngày 28/12/2026: gỡ từng bản sửa trên một bản sao mã nguồn, chạy cả 63 ca.
+Không gỡ gì: 63 đạt, 0 hỏng.
+Khi gỡ bản sửa WAL, tệp db.test.js còn báo thêm lỗi EPERM lúc dọn thư mục tạm trên Windows, do ca hỏng chưa đóng CSDL; lỗi này không tính là một ca.
+
+Bản sửa bị gỡ | Số ca hỏng | Ca hỏng
+Khóa địa điểm gồm tên | 3 | hai địa điểm khác tên nhưng trùng tọa độ được lưu riêng; nhập báo vị trí mục bị từ chối khi vượt giới hạn 500; nhập 50 mục có tên và địa chỉ dài tối đa không vượt giới hạn kích thước yêu cầu
+Báo mục vượt giới hạn | 1 | nhập báo vị trí mục bị từ chối khi vượt giới hạn 500
+Phục hồi khi CSDL hiện tại hỏng | 1 | vẫn phục hồi được khi CSDL hiện tại bị hỏng, bản hỏng được giữ lại
+Chặn phục hồi khi ứng dụng đang chạy | 1 | từ chối phục hồi khi ứng dụng đang dùng CSDL, bỏ qua khóa của tiến trình đã dừng
+Tùy chọn TRUST_PROXY | 1 | giới hạn đăng nhập sai tính theo IP thật và kiểm tra Origin theo X-Forwarded-Host
+Thống kê lấy cùng một bản ghi | 1 | thống kê lấy tên và địa chỉ từ cùng một bản ghi
+Tách mục lỗi khỏi mục vượt giới hạn | 1 | nhập báo vị trí mục bị từ chối khi vượt giới hạn 500
+Từ chối ứng dụng thứ hai | 1 | markInUse từ chối chạy ứng dụng thứ hai và bỏ qua CSDL trong bộ nhớ
+Sao chép cả tệp WAL khi phục hồi | 1 | phục hồi giữ cả dữ liệu còn trong file WAL của bản sao lưu
+Không ghi đè bản lưu trước khi phục hồi | 1 | không ghi đè bản lưu trước khi phục hồi đã có
+
+Không kiểm được bằng cách này: 6 bản sửa ở mã trình duyệt (nút định vị, bấm nhanh, hàng đợi Nominatim, cắt địa chỉ dài, mục khách vừa thêm, gửi theo nhóm 50) và 1 bản sửa của chính bộ kiểm thử.
