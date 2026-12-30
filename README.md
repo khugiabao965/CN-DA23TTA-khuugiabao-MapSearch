@@ -24,7 +24,7 @@ Xem [setup/HUONG_DAN_CAI_DAT.md](setup/HUONG_DAN_CAI_DAT.md). Mô tả chi tiế
 | `progress-report/` | Báo cáo tiến độ |
 | `thesis/doc/`, `thesis/pdf/` | Đề cương và quyển báo cáo |
 | `thesis/html/` | Tài liệu dạng web (chưa có) |
-| `thesis/abs/` | Slide, video báo cáo (chưa có) |
+| `thesis/abs/` | Slide báo cáo (chưa có video) |
 | `thesis/refs/` | Danh mục tài liệu tham khảo |
 
 ## Kiểm thử
